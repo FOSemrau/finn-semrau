@@ -36,7 +36,7 @@ I study how **global value chains and foreign direct investment** shape firms’
 
 ::: {.about-text}
 
-I am an economist and postdoctoral researcher at the [Kiel Institute for the World Economy](https://www.kielinstitut.de/de/expertinnen-und-experten/finn-ole-semrau/){.inline-link}, where I serve as Deputy Scientific Lead of the [Industrial Policy Lab](https://industrialpolicylab.de/de/start/){.inline-link}. I am also an Add-on Fellow of the [Joachim Herz Foundation](https://www.joachim-herz-stiftung.de/){.inline-link} (2026–2028).
+I am an economist and postdoctoral researcher at the [Kiel Institute for the World Economy](https://www.kielinstitut.de/de/expertinnen-und-experten/finn-ole-semrau/){.inline-link}, where I serve as Deputy Scientific Lead of the [Industrial Policy Lab](https://industrialpolicylab.de/de/start/){.inline-link}. I am also an Add-on Fellow of the [Joachim Herz Foundation](https://www.joachim-herz-stiftung.de/){.inline-link} (2026–2028) and Chair of the Expert Group on Innovation, Education and Technology Policy within the [Leibniz Research Network China](https://www.leibniz-china.de/mainnavigation/ueber-uns/expertinnengruppen){.inline-link}.
 
 My research is motivated by the challenge of shaping an **open global economy that fosters innovation and prosperity while addressing climate change and global inequalities**. Working at the intersection of international, environmental and innovation economics, I study how global value chains, foreign investment and industrial policies shape firms' behaviour, environmental performance and technological development. 
 
@@ -125,30 +125,29 @@ Conference of the Industrial Policy Lab · December 2025 · Foto by Stefanie Loo
 
 ::: {.research-card}
 
-### Industrial Policy & Geoeconomics
+### Industrial Policy & Technological Competition
 
-The design and effectiveness of policies that seek to build technological capabilities, strengthen competitiveness and reduce strategic dependencies.
-
-:::
-
-::: {.research-card}
-
-### Global Value Chains & FDI
-
-How firms’ positions in international production networks and foreign ownership affect innovation, environmental performance and economic development.
+How industrial policies shape technological development, industrial competitiveness and the global race for technological leadership, with a particular focus on China and Europe.
 
 :::
 
 ::: {.research-card}
 
-### Green Innovation & Transformation
+### Global Value Chains & Sustainable Development
 
-How public support, regulation and market incentives influence firms’ adoption of environmental innovations and clean technologies.
+How international production networks, foreign direct investment and firm behaviour shape environmental performance, social sustainability and economic development.
+
+:::
+
+::: {.research-card}
+
+### Green Innovation & Industrial Transformation
+
+How public support, environmental regulation and policy mixes shape firms’ innovation activities, the adoption of clean technologies and industrial decarbonisation.
 
 :::
 
 :::
-
 
 
 ::: {.policy-text}
@@ -158,11 +157,11 @@ How public support, regulation and market incentives influence firms’ adoption
 ## Policy & Public Engagement
 
 
-My policy work brings an international economics perspective to industrial policy and the green transformation. Through the [Industrial Policy Lab](https://industrialpolicylab.de/de/start/){.inline-link}, I examine how industrial policies shape technological competition, firms' investment decisions and international production networks. My current work covers the EU Industrial Accelerator Act, including the debate over "Made in Europe" versus "Made with Europe" and requirements on foreign investment, as well as the transformation of energy-intensive industries such as steel and the development of hydrogen technologies. Across these topics, I focus on the implications for decarbonisation, competitiveness and an open global economy.
+My policy work brings an international economics perspective to industrial policy and the green transformation. Through the [Industrial Policy Lab](https://industrialpolicylab.de/de/start/){.inline-link}, I examine how industrial policies shape technological competition, firms' investment decisions and international production networks. My current work covers the EU Industrial Accelerator Act, including the debate over "Made in Europe" versus "Made with Europe" and requirements on foreign investment, as well as the decarbonisation of energy-intensive industries such as steel and the development and competitiveness of clean technology industries, particularly hydrogen and offshore wind. Across these topics, I focus on how industrial policy can advance decarbonisation and strengthen competitiveness while preserving the benefits of an open global economy.
 
 Over the past decade, I have contributed to research, evaluation and policy projects for *German federal ministries, the European Parliament, UNIDO and GIZ*. I also spent three months as a visiting researcher at the *European Commission's Joint Research Centre* in Seville.
 
-I regularly contribute interviews and commentary on economic policy, industrial transformation and sustainability to *ZDF, ARD tagesschau, Deutschlandfunk, WDR5, NDR, dpa, Table.Media (China.Table) and Tagesspiegel Background*.
+I regularly contribute interviews and commentary on economic policy, industrial transformation and sustainability to major German media outlets, including *ARD tagesschau, ARD Plusminus, ZDF Mittagsmagazin, ZDF WISO, Frankfurter Allgemeine Zeitung (via dpa), Deutschlandfunk and Table.Media (China.Table)*.
 
 
 [Explore policy & media →](policy.qmd){.research-button}
